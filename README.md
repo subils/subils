@@ -1,7 +1,7 @@
 <a href="https://gsubils.com">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/profile-header-dark.png">
-    <img src="assets/profile-header-light.png" alt="Genís Subils, product builder and founder of JGS Store. From the first sketch in Figma to production with React, Next.js and TypeScript, while studying Computer Engineering at UPC. Open to product and frontend work, in Catalonia." width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark-v3.png">
+    <img src="assets/header-light-v3.png" alt="Genís Subils, product builder and founder of JGS Store. From the first sketch in Figma to production with React, Next.js and TypeScript, while studying Computer Engineering at UPC. Open to product and frontend work, in Catalonia." width="100%">
   </picture>
 </a>
 
